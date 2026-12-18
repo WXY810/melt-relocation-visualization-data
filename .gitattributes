@@ -1,0 +1,5 @@
+*.lvm -text -diff
+*.txt -text
+*.png binary
+*.csv text eol=lf
+*.md text eol=lf
